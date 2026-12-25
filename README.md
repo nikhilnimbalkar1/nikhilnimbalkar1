@@ -1,32 +1,11 @@
-<!--
-**nikhilnimbalkar1/nikhilnimbalkar1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://nikhilnimbalkar1.github.io"><img src="img/banner.webp" width="100%" alt="Nikhil, spelled in grains of wheat. Backend engineer. I build the whole app. Six years of Python behind payments, telecom and fashion retail."></a>
 
-Here are some ideas to get you started:
+### [Open my portfolio and try the apps](https://nikhilnimbalkar1.github.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+<a href="https://nikhilnimbalkar1.github.io/#eadat"><img src="img/eadat.webp" width="32.5%" alt="E-Adat: bookkeeping for a grain market firm"></a>
+<a href="https://nikhilnimbalkar1.github.io/#fittrack"><img src="img/fittrack.webp" width="32.5%" alt="FitTrack: an Android app for workouts and food"></a>
+<a href="https://nikhilnimbalkar1.github.io/#loanly"><img src="img/loanly.webp" width="32.5%" alt="Loanly: an Android app that shows what paying more does to a loan"></a>
+</p>
 
-👋 Hello, I'm Nikhil Nimbalkar!
-
-🔭 Exploring the realms of software development with a focus on Python and Web technologies. 
-
-🌟 Passionate about crafting robust and scalable solutions that empower businesses and enhance user experiences.
-
-🚀 Constantly striving to expand my knowledge and keep up with the latest trends in web development, cloud technologies, and software engineering best practices.
-
-💡 Strong problem-solving skills combined with a collaborative mindset, enabling effective teamwork and successful project outcomes.
-
-🌐 Open to exciting opportunities and collaborations in the tech industry. Let's connect and create something awesome together!
-
-📫 Feel free to reach out to me via [email](nsv.nimbalkar@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/nikhil-nimbalkar/). I'm always open to engaging in stimulating conversations and learning from fellow developers.
-
-🌟 Check out my projects below and explore the code that powers them! Contributions, feedback, and collaborations are always welcome.
-
-
+[LinkedIn](https://www.linkedin.com/in/nikhil-nimbalkar/) &nbsp; [Email](mailto:nsv.nimbalkar@gmail.com) &nbsp; [Get FitTrack](https://github.com/nikhilnimbalkar1/fit-track/releases/latest)
