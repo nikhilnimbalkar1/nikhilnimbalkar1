@@ -1,4 +1,4 @@
-<a href="https://nikhilnimbalkar1.github.io"><img src="img/banner.webp" width="100%" alt="Nikhil, spelled in small coloured blocks. I build software from the first need to the final release. Software engineer, six years in."></a>
+<a href="https://nikhilnimbalkar1.github.io"><img src="img/banner.webp" width="100%" alt="Nikhil Nimbalkar. I build software from the first need to the final release. Software engineer, six years in, across backend systems, data pipelines, web, mobile and AI tooling."></a>
 
 ### [Open my portfolio and try the apps](https://nikhilnimbalkar1.github.io)
 
