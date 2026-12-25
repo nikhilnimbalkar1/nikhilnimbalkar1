@@ -1,4 +1,4 @@
-<a href="https://nikhilnimbalkar1.github.io"><img src="img/banner.webp" width="100%" alt="Nikhil, spelled in grains of wheat. Backend engineer. I build the whole app. Six years of Python behind payments, telecom and fashion retail."></a>
+<a href="https://nikhilnimbalkar1.github.io"><img src="img/banner.webp" width="100%" alt="Nikhil, spelled in small coloured blocks. I build software from the first need to the final release. Software engineer, six years in."></a>
 
 ### [Open my portfolio and try the apps](https://nikhilnimbalkar1.github.io)
 
